@@ -1,0 +1,14 @@
+{
+    "manifest_version": 3,
+    "name": "BF Orders Monitor",
+    "version": "2.0.0",
+    "description": "Мониторинг заказов BoostingFactory с уведомлениями в браузере, звуком и (опционально) в Telegram",
+    "permissions": ["storage", "alarms", "notifications", "offscreen"],
+    "host_permissions": ["https://www.boostingfactory.com/*", "https://api.telegram.org/*"],
+    "icons": { "128": "icons/icon128.png" },
+    "action": { "default_popup": "popup.html" },
+    "background": { "service_worker": "background.js", "type": "module" },
+    "content_security_policy": {
+        "extension_pages": "script-src 'self'; object-src 'self';"
+    }
+}
